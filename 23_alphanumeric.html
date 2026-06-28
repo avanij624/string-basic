@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Check whether 'Python123' is alphanumeric.</h1>
+    <script>
+        let word = "Python123";
+        let result = true;
+
+        for (let i = 0; i < word.length; i++) {
+            if (
+                !(
+                    (word[i] >= 'a' && word[i] <= 'z') ||
+                    (word[i] >= 'A' && word[i] <= 'Z') ||
+                    (word[i] >= '0' && word[i] <= '9')
+                )
+            ) {
+                result = false;
+                break;
+            }
+        }
+
+        document.write(result);
+    </script>
+
+</body>
+
+</html>
